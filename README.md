@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fds-guard.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fds-guard?ref=badge_shield)
+
 <h2>DSGuard
   <small class="text-muted">
     <a href="https://github.com/dapphub/ds-guard"><span class="fa fa-github"></span></a>
@@ -50,3 +52,7 @@ permit an address to call a function at a contract (requires auth)
 
 #### `forbid`
 forbid an address from calling a function at a contract (requires auth)
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fds-guard.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fds-guard?ref=badge_large)
